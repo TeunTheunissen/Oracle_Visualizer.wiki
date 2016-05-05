@@ -1,0 +1,1 @@
+![Legenda](https://github.com/TeunTheunissen/Oracle_Visualizer/blob/master/examples/Legenda.PNG)
