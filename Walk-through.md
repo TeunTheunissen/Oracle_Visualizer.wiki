@@ -17,7 +17,7 @@ Each database object has it's own icon and label with the name.
 You can drag the nodes around the screen to re-adjust them.  
 In the infobox at the top left there is some information on the file loaded.  
 With the key combination Alt-I the [[legenda]] is activated that shows all the functions keys.   
-Type a name and it will appear in the searchbox, only the database object with that name and its related object are shown.  
+Type a name and it will appear in the searchbox, only the database object with that name and its related objects are shown.  
 The type filter show the database object read from the dependency file.  
 The searchtype filter shows the objecttypes that will be searched.  
  
