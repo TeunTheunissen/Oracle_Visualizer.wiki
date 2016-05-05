@@ -15,8 +15,5 @@ This file is an export of the following SQL statement:
 SELECT name, type, referenced_name, referenced_type   
 FROM USER_DEPENDENCIES;   
 
-NAME	        TYPE	        REFERENCED_NAME	 REFERENCED_TYPE  
----------------	--------------	---------------	 ---------------  
-
 USER_DEPENDENCIES is a Oracle system view.  
 
