@@ -20,5 +20,6 @@ With the key combination Alt-I the [[legenda]] is activated that shows all the f
 Type a name and it will appear in the searchbox, only the database object with that name and its related objects are shown.  
 The type filter show the database object read from the dependency file.  
 The searchtype filter shows the objecttypes that will be searched.  
- 
-
+Click with the right mouse button to show the popup menu.<br>
+The rightmenu options corresponds to the functions described in the legenda.
+![The popup menu](https://github.com/TeunTheunissen/Oracle_Visualizer/blob/master/examples/PopupMenu.png)
